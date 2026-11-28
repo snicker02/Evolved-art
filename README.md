@@ -125,3 +125,7 @@ Save an Animation: Before clicking Multi-Step Evolve, check the box that says "S
 
 Happy evolving!
 ![image](https://github.com/user-attachments/assets/974123e2-7039-4be2-a0db-5f2d1779f68f)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
